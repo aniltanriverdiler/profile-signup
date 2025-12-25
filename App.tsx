@@ -1,13 +1,14 @@
-import { ScreenContent } from 'components/ScreenContent';
 import { StatusBar } from 'expo-status-bar';
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
 import './global.css';
+import SignUpScreen from 'screens/SignUp';
 
 export default function App() {
   return (
-    <>
-      <ScreenContent title="Home" path="App.tsx"></ScreenContent>
+    <GestureHandlerRootView style={{ flex: 1 }}>
       <StatusBar style="auto" />
-    </>
+      <SignUpScreen />
+    </GestureHandlerRootView>
   );
 }
